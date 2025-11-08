@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio de Construcción</title>
+
+    <!-- Vinculación de hojas de estilo -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="core-styles.css">
+    <!-- Fuente similar a la usada en el ejemplo Haribo -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <!-- Insertar override para agrandar el fondo del hero -->
+    <style>
+        /* Fondo del hero: imagen cubre todo y se extiende hacia abajo */
+        #hero-2274 {
+            background-image: url('foto1.jpg');
+            background-size: cover; /* mantiene proporción, no distorsiona */
+            background-position: center top;
+            background-repeat: no-repeat;
+            min-height: 120vh; /* más largo hacia abajo */
+        }
+
+        /* Ajuste para móviles para que el contenido no se pierda */
+        @media (max-width: 768px) {
+            #hero-2274 {
+                min-height: 90vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- (Header moved inside hero) -->
+
+    <!-- ============================================ -->
+    <!--                    Hero                      -->
+    <!-- ============================================ -->
+
+    <section id="hero-2274">
+        <!-- Header restaurado: pill de navegación con búsqueda -->
+        <div class="hero-header">
+            <div class="header-inner">
+                <div class="pill-wrapper">
+                    <div class="contact-pill">Contacto</div>
+                    <nav class="pill-nav" aria-label="Main navigation">
+                        <ul class="pill-items">
+                            <li class="pill-item"><a href="#">Productos</a></li>
+                            <li class="pill-item"><a href="#">Empresa</a></li>
+                            <li class="pill-item pill-search">
+                                <a href="#" aria-label="Buscar">
+                                    <img src="lupa.png" alt="Buscar" style="height:1.2em;vertical-align:middle;" />
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="cs-container">
+            <div class="cs-content cs-content-flex">
+                <div class="cs-content-text">
+                    <h1 class="cs-title">GOMITAS QUE ALEGRAN TU DÍA</h1>
+                    <p class="cs-text">
+                        Descubre una explosión de sabor en cada mordida. Hechas con amor, color y la dulzura perfecta para cualquier momento.
+                    </p>
+                    <a href="#" class="cs-button-solid">
+                        Haz tu pedido ahora
+                        <img src="caramelo.png" alt="caramelo" class="btn-candy" />
+                        <span class="cs-button-arrow" aria-hidden="true"></span>
+                    </a>
+                </div>
+                <img src="logo1.png" alt="Logo" class="site-logo hero-logo-inline" />
+            </div>
+
+            <!-- Imagen del héroe eliminada: usamos solo el fondo global foto1.jpg -->
+        </div>
+
+        <!-- Se eliminaron los bloques decorativos; el sitio usa ahora solo el fondo global foto1.jpg -->
+    </section>
+
+    <!-- ============================================ -->
+    <!--                  Services                    -->
+    <!-- ============================================ -->
+
+    <section id="Hservices-2274">
+        <div class="cs-container">
+            <ul class="cs-card-group">
+                <li class="cs-item">
+                    <a href="#" class="cs-link">
+                    <span class="cs-icon placeholder-icon" aria-hidden="true"></span>
+                        <h3 class="cs-h3">Best House Renovation</h3>
+                        <p class="cs-item-text">
+                            Transform your home with trendy flooring and finishes!
+                        </p>
+                    </a>
+                </li>
+
+                <li class="cs-item">
+                    <a href="#" class="cs-link">
+                        <span class="cs-icon placeholder-icon" aria-hidden="true"></span>
+                        <h3 class="cs-h3">Quality Always Matters</h3>
+                        <p class="cs-item-text">
+                            Quality renovations provide lasting beauty and functionality.
+                        </p>
+                    </a>
+                </li>
+
+                <li class="cs-item">
+                    <a href="#" class="cs-link">
+                        <span class="cs-icon placeholder-icon" aria-hidden="true"></span>
+                        <h3 class="cs-h3">Effective Teamwork</h3>
+                        <p class="cs-item-text">
+                            Collaboration drives success through shared goals and communication.
+                        </p>
+                    </a>
+                </li>
+
+                <li class="cs-item">
+                    <a href="#" class="cs-link">
+                        <span class="cs-icon placeholder-icon" aria-hidden="true"></span>
+                        <span class="cs-number">3K+</span>
+                        <h3 class="cs-h3">Happy Customers</h3>
+                        <p class="cs-item-text">
+                            With more than 7 years of expertise we served our clients.
+                        </p>
+                        <span class="cs-fake-link">
+                            Let's Work Together
+                            <span class="cs-arrow" aria-hidden="true"></span>
+                        </span>
+                        <div class="cs-background" aria-hidden="true"></div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+</body>
+</html>

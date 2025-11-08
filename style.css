@@ -1,0 +1,706 @@
+/* -------------------------- */
+/*           Hero             */
+/* -------------------------- */
+
+/* Fondo global: usa la imagen local foto1.jpg */
+body {
+  background-image: url("foto1.jpg");
+  /* cubrir completamente la ventana y recortar los bordes para evitar ver la parte inferior
+     de la imagen; así el fondo llena el viewport y no aparece 'reduccido' */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  min-height: 100vh;
+}
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #hero-2274 {
+    /* 150px - 350px Top */
+    padding: clamp(9rem, 30.95vw, 21.875rem) 1rem 0;
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+  }
+
+  #hero-2274 .cs-container {
+    width: 100%;
+    max-width: 80rem;
+    margin: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5.5rem;
+  }
+
+  #hero-2274 .cs-content {
+    text-align: left;
+    width: 100%;
+    /* quitar límite del contenedor principal para permitir que el texto se expanda */
+    max-width: none; /* anteriormente 60rem */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    z-index: 10;
+  }
+
+  #hero-2274 .cs-title {
+    font-size: clamp(2.8rem, 7vw, 4.2rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1em;
+    letter-spacing: 0.04em;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 0 1.2rem;
+    color: #fff;
+    text-shadow: 2px 4px 16px rgba(0,0,0,0.18);
+    position: relative;
+  }
+
+  #hero-2274 .cs-text {
+    font-size: clamp(1.15rem, 2.7vw, 1.35rem);
+    line-height: 1.6em;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 0 2.2rem;
+    color: #fafbfc;
+    opacity: 0.92;
+    letter-spacing: 0.01em;
+    text-shadow: 1px 2px 8px rgba(0,0,0,0.10);
+  }
+
+  #hero-2274 .cs-button-solid {
+    font-size: 1rem;
+    text-align: center;
+    line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+    text-decoration: none;
+    font-weight: 700;
+    overflow: hidden;
+    margin: 0;
+    color: #fff;
+    padding: 0 1.75rem;
+    background-color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    position: relative;
+    z-index: 1;
+    transition: color 0.3s;
+  }
+
+  #hero-2274 .cs-button-solid::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    background: #000;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: width 0.3s;
+  }
+
+  #hero-2274 .cs-button-solid:hover::before {
+    width: 100%;
+  }
+
+  #hero-2274 .cs-picture {
+    width: 100%;
+    max-width: clamp(26.6875rem, 50vw, 36.3125rem);
+    height: auto;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    z-index: 7;
+  }
+
+  #hero-2274 .cs-picture img {
+    width: 100%;
+    height: auto;
+  }
+
+  #hero-2274 .cs-image-group {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+  }
+
+  #hero-2274 .cs-background {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  #hero-2274 .cs-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+
+  #hero-2274 .cs-background1::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000;
+    opacity: 0.72;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  #hero-2274 .cs-background2 {
+    height: 100vw;
+    max-height: 30rem;
+    flex: none;
+  }
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+  #hero-2274 {
+    padding-bottom: 9.375rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5.625rem;
+  }
+
+  #hero-2274 .cs-container {
+    justify-content: flex-start;
+    flex-direction: row;
+  }
+
+  #hero-2274 .cs-content {
+    text-align: left;
+    width: 53%;
+    align-items: flex-start;
+  }
+
+  /* Allow the flex variant to use more horizontal space on tablet/desktop
+     so the text can display more words per line. */
+  #hero-2274 .cs-content.cs-content-flex {
+    width: auto;
+    max-width: none;
+  }
+
+  #hero-2274 .cs-picture {
+    width: 56%;
+    position: absolute;
+    bottom: -4.0625rem;
+    right: -1.875rem;
+  }
+
+  #hero-2274 .cs-image-group {
+    flex-direction: row;
+  }
+
+  #hero-2274 .cs-background2 {
+    width: 25vw;
+    height: 100%;
+    max-height: 100%;
+    border-left: 2px solid #ffc219;
+  }
+}
+
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+  #hero-2274 {
+    padding-bottom: clamp(6.25rem, 12vw, 10.9375rem);
+  }
+
+  #hero-2274 .cs-picture {
+    width: 45%;
+    bottom: calc(clamp(6.25rem, 12vw, 10.9375rem) * -1);
+    right: clamp(2rem, 5vw, 5rem);
+  }
+
+  #hero-2274 .cs-background2 {
+    width: 32.8125vw;
+  }
+}
+
+/* -------------------------- */
+/*       Placeholders CSS     */
+/* -------------------------- */
+
+/* General placeholder box used where images were removed */
+.placeholder {
+  background-color: #e9ecef;
+}
+
+/* Hero person placeholder (responsive) */
+.cs-picture.placeholder.cs-picture--person {
+  min-height: 320px;
+  background-color: #d8eaff;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* Decorative background blocks */
+.cs-background {
+  background-size: cover;
+  background-position: center center;
+}
+
+.cs-background.cs-background1 {
+  background-color: #bdbdbd;
+}
+
+.cs-background.cs-background2 {
+  background-color: #9e9e9e;
+}
+
+/* Small icon placeholders used in lists */
+.cs-icon.placeholder-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: #ffc219;
+  border-radius: 6px;
+}
+
+/* Simple arrow placeholders */
+.cs-button-arrow {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-left: 0.5rem;
+  background: transparent;
+  border-left: 6px solid #fff;
+  border-top: 6px solid transparent;
+  transform: rotate(-45deg);
+}
+
+/* Imagen del caramelo dentro del botón */
+.cs-button-solid .btn-candy {
+  display: inline-block;
+  width: 32px;
+  height: auto;
+  margin-left: 0.6rem;
+  vertical-align: middle;
+}
+
+.cs-arrow {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 0.5rem;
+  background: #ffc219;
+  transform: rotate(45deg);
+}
+
+/* Override: permitir que el `body` muestre la imagen de fondo
+   eliminando el fondo blanco del hero que la cubría. */
+#hero-2274 {
+  background-color: transparent !important;
+}
+
+#hero-2274 .cs-container,
+#hero-2274 .cs-content {
+  background: transparent !important;
+}
+
+/* Header inside hero: logo (left) and pill (right) positioned over the hero
+   so they don't follow when the user scrolls past the hero. */
+
+.hero-header {
+  position: absolute;
+  top: 24px;
+  right: 4vw;
+  width: auto;
+  z-index: 1600;
+  pointer-events: auto;
+}
+.hero-header .header-inner {
+  margin: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 0;
+}
+
+/* Logo inside hero (left side of header-inner) */
+.site-logo {
+  height: 160px; /* aumentado para logo más grande */
+  width: auto;
+  display: block;
+}
+
+/* Pill wrapper on the right inside the hero */
+.pill-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.contact-pill {
+  background: #ffffff;
+  color: #e63946;
+  padding: 5px 12px; /* ligeramente más alto para equilibrio */
+  border-radius: 16px;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.10);
+  font-size: 0.85rem;
+}
+.pill-nav {
+  background: #ffffff;
+  padding: 8px 28px; /* un poco más alto y menos alargado */
+  border-radius: 999px; /* apariencia alargada */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+.pill-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 24px; /* menos separación para parecer un solo pill largo */
+}
+.pill-item a {
+  color: #e63946; /* rojo vivo para el texto */
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.28rem; /* ajuste a tamaño Haribo-like */
+  font-family: 'Baloo 2', 'Poppins', Arial, sans-serif; /* tipografía redondeada similar */
+}
+.pill-item.pill-search a {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  background: transparent;
+  color: #e63946;
+  font-size: 1rem;
+  border-radius: 50%;
+}
+.pill-item.pill-mascot {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 1.5rem;
+}
+
+/* Empujar contenido hacia abajo para que no quede bajo la navbar */
+body {
+  /* header is inside the hero now, no extra top padding needed */
+  padding-top: 0;
+}
+
+/* Bajar el texto del hero para alinear con diseño */
+#hero-2274 .cs-content {
+  padding-top: 40px; /* aumenta si quieres bajarlo más */
+}
+
+@media (max-width: 48rem) {
+  #hero-2274 .cs-content {
+    transform: none; /* en móvil mantener flujo normal */
+    padding-left: 1rem;
+  }
+  .site-logo {
+    height: 120px; /* tamaño mayor en móvil también */
+  }
+}
+
+/* -------------------------- */
+/*         Services           */
+/* -------------------------- */
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+  #Hservices-2274 {
+    width: 100%;
+    padding: var(--sectionPadding);
+    position: relative;
+    z-index: 20;
+  }
+
+  #Hservices-2274 .cs-container {
+    max-width: 80rem;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  #Hservices-2274 .cs-card-group {
+    width: 100%;
+    max-width: 80rem;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    row-gap: 2rem;
+  }
+
+  #Hservices-2274 .cs-item {
+    text-align: left;
+    list-style: none;
+    width: 100%;
+    grid-column: span 12;
+    position: relative;
+    transition: background-color 0.3s, border-color 0.3s;
+  }
+
+  #Hservices-2274 .cs-item:last-of-type .cs-link {
+    padding: clamp(2rem, 7vw, 5rem) clamp(1rem, 4vw, 5rem);
+  }
+
+  #Hservices-2274 .cs-item:last-of-type .cs-icon {
+    width: 4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  #Hservices-2274 .cs-item:last-of-type .cs-h3 {
+    font-size: 1.5625rem;
+  }
+
+  #Hservices-2274 .cs-item:last-of-type .cs-item-text {
+    margin-bottom: 2rem;
+  }
+
+  #Hservices-2274 .cs-number {
+    font-size: 4.5rem;
+    line-height: 1.2em;
+    font-weight: 700;
+    margin: 0;
+    color: var(--headerColor);
+  }
+
+  #Hservices-2274 .cs-fake-link {
+    font-size: 1rem;
+    line-height: 1.2em;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 1px solid var(--primary);
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  #Hservices-2274 .cs-background {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+
+  #Hservices-2274 .cs-background::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    opacity: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+
+  #Hservices-2274 .cs-background img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.08;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  #Hservices-2274 .cs-link {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #Hservices-2274 .cs-icon {
+    width: 2.5rem;
+    height: auto;
+    margin: 0 0 1.25rem 0;
+  }
+
+  #Hservices-2274 .cs-h3 {
+    font-size: clamp(1.25rem, 2vw, 1.5625rem);
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    color: var(--headerColor);
+    transition: color 0.3s;
+  }
+
+  #Hservices-2274 .cs-item-text {
+    font-size: clamp(0.875rem, 1.5vw, 1rem);
+    line-height: 1.5em;
+    margin: 0;
+    color: var(--bodyTextColor);
+    transition: color 0.3s, opacity 0.3s;
+  }
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+  #Hservices-2274 .cs-card-group {
+    width: 44%;
+  }
+
+  #Hservices-2274 .cs-item:last-of-type {
+    width: 49%;
+    position: absolute;
+    right: 0;
+    top: calc(clamp(10rem, 20vw, 12.5rem) * -1);
+  }
+}
+
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+  #Hservices-2274 .cs-item:last-of-type {
+    width: 37vw;
+    max-width: 25rem;
+  }
+}
+
+/* Large Desktop - 1300px */
+@media only screen and (min-width: 81.25rem) {
+  #Hservices-2274 {
+    padding: 0;
+  }
+
+  #Hservices-2274 .cs-card-group {
+    width: 53.75rem;
+    padding: 3.75rem 0;
+    column-gap: 1.25rem;
+  }
+
+  #Hservices-2274 .cs-item {
+    grid-column: span 4;
+  }
+
+  #Hservices-2274 .cs-item:last-of-type {
+    top: auto;
+    bottom: 0;
+  }
+}
+
+/* --- Hero content offset to avoid overlapping large logo --- */
+/* Move hero text up/down so it doesn't overlap the .site-logo which is larger now */
+/* Hero content flex: logo + texto alineados horizontalmente */
+
+/* Layout: texto más ancho y menos apilado */
+#hero-2274 .cs-content.cs-content-flex {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between; /* texto a la izquierda, logo empujado a la derecha */
+  gap: 4rem;
+  padding-top: 0;
+  margin-left: 6vw; /* controla separación desde el borde izquierdo */
+  margin-right: 6vw; /* mantener margen derecho para logo */
+}
+
+.cs-content-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* aumentar para que título y párrafo tengan más espacio horizontal */
+  max-width: 85vw; /* antes 60vw */
+}
+
+/* Forzar que el bloque de texto use todo el espacio disponible dentro
+   del contenedor flex y que el logo no comprima el ancho del texto. */
+.cs-content.cs-content-flex .cs-content-text {
+  flex: 1 1 auto;
+  max-width: none;
+}
+
+.cs-content.cs-content-flex .hero-logo-inline {
+  flex: 0 0 auto;
+  max-width: 18rem; /* limitar tamaño del logo para no empujar el texto */
+  height: auto;
+  margin-left: 2rem;
+}
+
+/* Dimensiones originales para el texto del hero */
+#hero-2274 .cs-title {
+    font-size: clamp(2.8rem, 7vw, 4.2rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1em;
+    letter-spacing: 0.04em;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 0 1.2rem;
+    color: #fff;
+    text-shadow: 2px 4px 16px rgba(0,0,0,0.18);
+    position: relative;
+}
+
+#hero-2274 .cs-text {
+    font-size: clamp(1.15rem, 2.7vw, 1.35rem);
+    line-height: 1.6em;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 0 2.2rem;
+    color: #fafbfc;
+    opacity: 0.92;
+    letter-spacing: 0.01em;
+    text-shadow: 1px 2px 8px rgba(0,0,0,0.10);
+}
+
+.cs-title {
+  /* font-size: 3.4rem; */
+  /* ...existing code... */
+}
+.cs-text {
+  /* font-size: 1.25rem; */
+  /* ...existing code... */
+}
+@media (max-width: 64rem) {
+  /* ...existing code... */
+  .cs-title {
+    /* font-size: 2.6rem; */
+  }
+  .cs-text {
+    /* font-size: 1.1rem; */
+  }
+}
+@media (max-width: 48rem) {
+  /* ...existing code... */
+  .cs-title {
+    /* font-size: 1.6rem; */
+  }
+  .cs-text {
+    /* font-size: 1rem; */
+  }
+}
+
+/* Para mover el texto del hero a una posición específica desde la izquierda */
+#hero-2274 .cs-content.cs-content-flex .cs-content-text {
+    margin-left: 0px; /* Cambia 120px por el valor que desees */
+}
+
+/* Si quieres que todo el bloque (texto + logo) se mueva, usa: */
+#hero-2274 .cs-content.cs-content-flex {
+    margin-left: 0px; /* Cambia 120px por el valor que desees */
+}

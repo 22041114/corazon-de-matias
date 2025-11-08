@@ -1,0 +1,218 @@
+:root {
+    /* Variables globales */
+    --primary: #ff6a3e;
+    --primaryLight: #ffba43;
+    --secondary: #ffba43;
+    --secondaryLight: #ffba43;
+    --headerColor: #1a1a1a;
+    --bodyTextColor: #4e4b66;
+    --bodyTextColorWhite: #fafbfc;
+
+    /* Tamaños de fuente */
+    --topperFontSize: clamp(0.8125rem, 1.6vw, 1rem); /* 13px - 16px */
+    --headerFontSize: clamp(1.9375rem, 3.9vw, 3.0625rem); /* 31px - 49px */
+    --bodyFontSize: 1rem;
+
+    /* Espaciado general */
+    --sectionPadding: clamp(3.75rem, 7.82vw, 6.25rem) 1rem;
+}
+
+/* ===========================
+   Estilos base globales
+=========================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #ffffff;
+    color: var(--bodyTextColor);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ===========================
+   Textos generales
+=========================== */
+.cs-topper {
+    font-size: var(--topperFontSize);
+    line-height: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.25rem;
+    display: block;
+}
+
+.cs-title {
+    font-size: var(--headerFontSize);
+    font-weight: 900;
+    line-height: 1.2em;
+    max-width: 43.75rem;
+    margin: 0 0 1rem 0;
+    color: var(--headerColor);
+    position: relative;
+}
+
+.cs-text {
+    font-size: var(--bodyFontSize);
+    line-height: 1.5em;
+    max-width: 40.625rem;
+    margin: 0;
+    color: var(--bodyTextColor);
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+#hero-2274 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--sectionPadding);
+    overflow: hidden;
+    background-color: #fff;
+}
+
+#hero-2274 .cs-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+#hero-2274 .cs-content {
+    z-index: 2;
+    max-width: 500px;
+}
+
+#hero-2274 .cs-button-solid {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+#hero-2274 .cs-button-solid:hover {
+    background-color: var(--primaryLight);
+}
+
+#hero-2274 .cs-picture img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Fondo de imágenes laterales */
+#hero-2274 .cs-image-group {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: hidden;
+}
+
+#hero-2274 .cs-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+}
+
+/* ===========================
+   Services Section
+=========================== */
+#Hservices-2274 {
+    padding: var(--sectionPadding);
+    background-color: #fafafa;
+}
+
+#Hservices-2274 .cs-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+#Hservices-2274 .cs-card-group {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+#Hservices-2274 .cs-item {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#Hservices-2274 .cs-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#Hservices-2274 .cs-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding: 2rem;
+}
+
+#Hservices-2274 .cs-icon {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+#Hservices-2274 .cs-h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--headerColor);
+}
+
+#Hservices-2274 .cs-item-text {
+    font-size: 1rem;
+    line-height: 1.5em;
+    color: var(--bodyTextColor);
+}
+
+#Hservices-2274 .cs-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+#Hservices-2274 .cs-fake-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+#Hservices-2274 .cs-background img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 1rem;
+}
